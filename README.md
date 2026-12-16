@@ -183,6 +183,7 @@ function calculate() {
 });
 ```
 ## OUTPUT:
-Screenshot 2026-12-08 215751.png
+<img width="662" height="652" alt="Screenshot 2026-12-08 215751" src="https://github.com/user-attachments/assets/3e287a0c-c437-436e-9038-34a599dcf915" />
+
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
